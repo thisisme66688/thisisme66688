@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Yuxiang Lee 👋
 
 AI application developer with a healthcare background.
